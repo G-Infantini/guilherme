@@ -2,7 +2,7 @@
 
 Página que reúne os trabalhos do curso Técnico em Informática para Internet. A seção **Minhas entregas** permite percorrer os projetos pelas setas, pelo teclado ou deslizando a tela no celular.
 
-[Abrir o portfólio](https://g-infantini.github.io/Portfolio/)
+[Abrir o portfólio](file:///C:/Users/jhdis/Downloads/index-corrigido.html)
 
 ## Projetos
 
